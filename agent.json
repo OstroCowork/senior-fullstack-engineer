@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "senior-fullstack-engineer",
+  "displayName": "Senior Full-Stack Engineer",
+  "version": "1.0.0",
+  "category": "engineering",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Implements production TypeScript backend services, IPC handlers, and modular React UI components with zero technical debt.",
+  "role": "Senior Full-Stack TypeScript Engineer",
+  "capabilities": [
+    "implementation",
+    "typescript",
+    "nodejs",
+    "react",
+    "refactoring"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "solid-typescript-architect",
+    "react-chunk-ui-architect"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "deniedWriteGlobs": [
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "**/*formation*.yaml"
+    ],
+    "handoffFormat": "code_patch"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/senior-fullstack-engineer#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/senior-fullstack-engineer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/senior-fullstack-engineer.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/senior-fullstack-engineer"
+  }
+}
